@@ -1,0 +1,9 @@
+.venv/
+.idea/
+__pycache__/
+*.pyc
+# private / sensitive
+synonym_map_*.txt
+chat.txt
+config.ini
+*.pdf
