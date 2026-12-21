@@ -7,3 +7,4 @@ synonym_map_*.txt
 chat.txt
 config.ini
 *.pdf
+data/
